@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: JD's PCs Filter
 ! Description: JD's PCs Custom Managed Filter
-! Version: 1.26.11.23.1020
+! Version: 1.26.11.30.1037
 ! Expires: 1 day (update frequency)
 !
 ! ALLOWLIST !
@@ -62,8 +62,6 @@
 @@||pandasecurity.com^
 @@||instance-g467dn-relay.screenconnect.com^
 @@||rephr.com^
-@@||vista.com^
-@@||vistaprint.com^
 @@||cimpress.io^
 ! BLOCKLIST !
 ||youporn.com^
